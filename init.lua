@@ -17,7 +17,7 @@ local RESOLUTIONS = {
 -- ==== CONFIG ====
 local config = {
 	input = {
-		sensitivity = options.NORMAL_SENS,
+		raw_sensitivity = options.NORMAL_SENS,
 		remaps = options.REMAPS,
 	},
 	theme = {

@@ -14,8 +14,8 @@ O.Y = 0.55
 O.WIDTH = 0.85
 O.HEIGHT = 0.0075
 
-O.NORMAL_SENS = 16
-O.MEASURE_SENS = 1
+O.NORMAL_SENS = 1
+O.MEASURE_SENS = 0.0725
 
 O.WIDE = "*-H"
 O.THIN = "*-X"
@@ -49,7 +49,7 @@ end
 O.NORMAL_LEAVE = function()
 	waywall.set_resolution(0, 0)
 	mirrors.show_mirrors(false, false, false, false)
-	waywall.set_sensitivity(O.NORMAL_SENS)
+	waywall.set_raw_sensitivity(O.NORMAL_SENS)
 	waywall.exec("ydotool key -d 0 66:1 66:0")
 	waywall.show_floating(false)
 end
