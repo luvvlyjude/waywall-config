@@ -41,11 +41,20 @@ M.try_lock = function(inst_x, inst_y)
 	return waywall.state().screen == "wall" and M.lock_instance(inst_x, inst_y)
 end
 
+local nbb_pid = nil
+
 M.is_nbb_running = function()
+	if nbb_pid then
+		local proc = io.open("/proc/" .. nbb_pid .. "/cmdline")
+		if proc then
+			proc:close()
+			return true
+		end
+	end
 	local handle = io.popen("pgrep -fi 'java.*ninjabrain.*bot.*jar'")
-	local result = handle:read("*l")
+	nbb_pid = handle:read("*l")
 	handle:close()
-	return result ~= nil
+	return nbb_pid ~= nil
 end
 
 M.toggle_nbb = function()
