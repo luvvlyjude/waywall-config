@@ -21,7 +21,7 @@ local config = {
 		remaps = options.REMAPS,
 	},
 	theme = {
-		background = "#00000000",
+		background = "#000000ff",
 		ninb_anchor = {
 			position = "topright",
 			y = 120,
