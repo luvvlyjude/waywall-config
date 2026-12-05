@@ -22,6 +22,7 @@ local config = {
 	},
 	theme = {
 		background = "#000000ff",
+		cursor_size = 32,
 		ninb_anchor = {
 			position = "topright",
 			y = 120,
@@ -40,6 +41,8 @@ local config = {
 	},
 	experimental = {
 		tearing = true,
+		-- Draw the cursor into the game frame instead of Jay compositing it
+		draw_cursor = true,
 		-- debug = true,
 	},
 	window = {
