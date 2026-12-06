@@ -43,6 +43,8 @@ local config = {
 		tearing = true,
 		-- Draw the cursor into the game frame instead of Jay compositing it
 		draw_cursor = true,
+		-- Game frames per refresh needed to draw it; below that Jay draws it (2 = 120 FPS at 60 Hz)
+		cursor_frames_per_refresh = 2,
 		-- debug = true,
 	},
 	window = {
